@@ -1,4 +1,4 @@
-# This is where you will find lots of documentation for how to set up the powerful combination of ROS, Gazebo, Python, and simulated computer vision for an AR Drone. All of the setups assume that you have Ubuntu running on your laptop after coming out of Software Design. (This will also serve as a reminder of what I've figured out so far and what I haven't)
+This is where you will find lots of documentation for how to set up the powerful combination of ROS, Gazebo, Python, and simulated computer vision for an AR Drone. All of the setups assume that you have Ubuntu running on your laptop after coming out of Software Design. (This will also serve as a reminder of what I've figured out so far and what I haven't)
 
 ## Setting up ROS
 ROS is short for Robot Operating System. The purpose of ROS is to make it easier for all of the different sensors and actuators on a robot to communicate. You can go [here](http://wiki.ros.org/kinetic/Installation/Ubuntu) to install ROS Kinetic on Ubuntu. All you have to do is follow the instructions and ctrl-shift-c and ctrl-shift-v all the commands into your terminal. Make sure to get the full install.
